@@ -1,0 +1,35 @@
+# Large binary files
+*.tar.gz
+*.zip
+salome.tar.gz
+
+# Build artifacts and cache
+*.o
+*.so
+*.a
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Simulation outputs and temporary files
+runs/*/postProcessing/
+runs/*/*.log
+runs/*/*.out
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Local development
+.env
+.env.local
+*.pid
